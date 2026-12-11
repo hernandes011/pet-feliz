@@ -1,0 +1,56 @@
+PET FELIZ - TRABALHO FINAL DE PROGRAMACAO WEB
+
+COMO ABRIR
+1. Extraia a pasta petshop_basico.
+2. Abra a pasta no Visual Studio Code.
+3. Abra o arquivo index.html usando a extensao Live Server.
+4. Use o menu superior para acessar as cinco paginas.
+
+PAGINAS DO SITE
+- index.html: pagina inicial com todos os produtos.
+- acesso.html: cadastro e acesso demonstrativo.
+- produtos.html: cadastro, consulta e remocao de produtos.
+- detalhe.html: detalhes do produto e botao Comprar.
+- carrinho.html: itens, subtotais, quantidade total e valor total.
+
+ORGANIZACAO DO JAVASCRIPT
+- js/compartilhado/dados.js: funcoes de armazenamento, preco e imagens usadas por varias paginas.
+- js/paginas/inicio/inicio.js: codigo da pagina inicial.
+- js/paginas/acesso/acesso.js: codigo de cadastro e acesso.
+- js/paginas/produtos/produtos.js: codigo de cadastro, consulta e remocao dos produtos.
+- js/paginas/detalhe/detalhe.js: codigo dos detalhes e da compra.
+- js/paginas/carrinho/carrinho.js: codigo do carrinho e dos calculos.
+
+Cada pagina HTML carrega primeiro o arquivo compartilhado e depois o JavaScript da propria pagina.
+
+SENHA DE DEMONSTRACAO
+A senha para entrar em qualquer conta cadastrada e: teste123
+A senha e fixa no codigo e nao e armazenada no localStorage.
+
+COMO TESTAR
+1. Acesse Cadastro / Acesso e cadastre nome e e-mail.
+2. Entre usando o mesmo e-mail e a senha teste123.
+3. Acesse Produtos e cadastre, por exemplo:
+   Nome: Racao para cachorro
+   Categoria: Alimentacao
+   Descricao: Racao para alimentacao diaria.
+   Preco: 49.90
+   Caminho da imagem: imagens/racao.svg
+4. Cadastre outro produto, por exemplo:
+   Nome: Brinquedo para cachorro
+   Categoria: Brinquedos
+   Descricao: Brinquedo para divertir seu pet.
+   Preco: 15.00
+   Caminho da imagem: imagens/brinquedo.svg
+5. Volte ao Inicio, abra um produto e compre uma quantidade.
+6. Abra o Carrinho e confira os subtotais e o total.
+7. Atualize a pagina para conferir se os dados continuam salvos.
+8. Remova um item do carrinho e confira os totais novamente.
+
+OUTROS ARQUIVOS
+- O CSS esta em css/style.css.
+- As imagens estao na pasta imagens.
+- Os dados ficam no localStorage do navegador usado para abrir o site.
+
+OBSERVACAO
+Este e um projeto didatico. O acesso e demonstrativo e nao oferece seguranca real.

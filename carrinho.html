@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pet Feliz - Carrinho</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container topo">
+            <a class="logo" href="index.html">Pet Feliz</a>
+            <nav>
+                <a href="index.html">Início</a>
+                <a href="acesso.html">Cadastro / Acesso</a>
+                <a href="produtos.html">Produtos</a>
+                <a href="carrinho.html">Carrinho</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="secao">
+            <h1>Meu carrinho</h1>
+            <p class="texto-ajuda">Confira os produtos que você adicionou.</p>
+
+            <div class="duas-colunas carrinho-colunas">
+                <div id="listaCarrinho" class="lista-gerenciar"></div>
+
+                <aside class="painel resumo">
+                    <h2>Resumo</h2>
+                    <p>Total de unidades: <strong id="totalUnidades">0</strong></p>
+                    <hr>
+                    <p class="total">Total: <strong id="valorTotal">R$ 0,00</strong></p>
+                </aside>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Pet Feliz - Loja virtual demonstrativa</p>
+    </footer>
+
+    <script src="js/compartilhado/dados.js"></script>
+    <script src="js/paginas/carrinho/carrinho.js"></script>
+</body>
+</html>

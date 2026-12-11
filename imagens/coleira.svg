@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260">
+  <rect width="400" height="260" rx="18" fill="#e8f3e9"/>
+  <path d="M105 90c45 45 145 45 190 0l-18 88c-48 34-106 34-154 0z" fill="#5c9ec1" stroke="#326c89" stroke-width="6"/>
+  <rect x="178" y="128" width="44" height="50" rx="6" fill="#f3c85b" stroke="#b28b31" stroke-width="4"/>
+  <circle cx="200" cy="151" r="7" fill="#fff4cf"/>
+  <path d="M185 180l15 22 15-22" fill="#f3c85b" stroke="#b28b31" stroke-width="4"/>
+  <text x="200" y="235" text-anchor="middle" font-family="Arial" font-size="19" fill="#52665a">COLEIRA</text>
+</svg>

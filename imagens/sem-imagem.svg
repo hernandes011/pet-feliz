@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260">
+  <rect width="400" height="260" rx="18" fill="#eeeeee"/>
+  <rect x="135" y="65" width="130" height="110" rx="10" fill="#d5d5d5"/>
+  <circle cx="175" cy="105" r="14" fill="#ffffff"/>
+  <path d="M145 160l35-35 24 22 19-18 32 31z" fill="#ffffff"/>
+  <text x="200" y="215" text-anchor="middle" font-family="Arial" font-size="18" fill="#666666">Imagem indisponivel</text>
+</svg>
